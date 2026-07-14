@@ -1,0 +1,28 @@
+
+> 33grapher@0.1.0 dev
+> next dev --turbopack --hostname 127.0.0.1 --port 3000
+
+   ▲ Next.js 15.5.19 (Turbopack)
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 5.7s
+ ○ Compiling /diagram-builder ...
+ ✓ Compiled /diagram-builder in 22.4s
+ GET /diagram-builder 200 in 25555ms
+ GET /data-visualization 200 in 24563ms
+ GET /diagram-builder 200 in 334ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1702ms
+ GET /dashboard 200 in 1889ms
+ GET /diagram-builder 200 in 254ms
+ ○ Compiling /function-plotter ...
+ GET /data-visualization 200 in 259ms
+ ✓ Compiled /function-plotter in 1872ms
+ GET /function-plotter 200 in 2027ms
+ ✓ Compiled in 93ms
+ ○ Compiling /projects ...
+ ✓ Compiled /projects in 6s
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 5.8s
